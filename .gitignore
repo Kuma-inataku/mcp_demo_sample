@@ -38,6 +38,12 @@ desktop.ini
 *.secrets
 *.local
 
+# 依存関係ロックファイル（環境によって異なる可能性）
+uv.lock
+
+# Pythonバージョン指定（開発環境固有）
+.python-version
+
 # 一時ファイル
 *.swp
 *.tmp
