@@ -1,0 +1,43 @@
+# Python バイトコード／キャッシュ
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 仮想環境（uvが作る .venv）
+.venv/
+
+# ビルド/配布物
+build/
+dist/
+*.egg-info/
+
+# テスト/静的解析キャッシュ
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.cache/
+
+# ログ
+*.log
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.history/
+
+# 環境変数・秘密情報（自分で置く場合）
+.env
+.env.*
+*.secret
+*.secrets
+*.local
+
+# 一時ファイル
+*.swp
+*.tmp
